@@ -1,0 +1,1098 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Camiseta Oficial Brasil 2024 | CBF Nike</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@400;600;700;900&family=Barlow+Condensed:wght@700;900&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --amarelo: #F7D000;
+    --verde: #009C3B;
+    --verde-escuro: #006B28;
+    --azul: #002776;
+    --branco: #FFFFFF;
+    --cinza-escuro: #111111;
+    --cinza: #1a1a1a;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Barlow', sans-serif;
+    background: var(--cinza-escuro);
+    color: var(--branco);
+    overflow-x: hidden;
+  }
+
+  /* ===== BARRA TOPO ===== */
+  .topbar {
+    background: var(--verde);
+    text-align: center;
+    padding: 10px;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    animation: pulse-bg 2s infinite;
+  }
+  @keyframes pulse-bg {
+    0%,100% { background: var(--verde); }
+    50% { background: var(--verde-escuro); }
+  }
+  .topbar span { color: var(--amarelo); }
+
+  /* ===== NAV ===== */
+  nav {
+    background: rgba(0,0,0,0.95);
+    padding: 16px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 2px solid var(--amarelo);
+  }
+  .nav-logo {
+    font-family: 'Bebas Neue', cursive;
+    font-size: 28px;
+    color: var(--amarelo);
+    letter-spacing: 3px;
+  }
+  .nav-logo span { color: var(--verde); }
+  .nav-cta {
+    background: var(--amarelo);
+    color: var(--cinza-escuro);
+    padding: 10px 24px;
+    border: none;
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 16px;
+    font-weight: 900;
+    letter-spacing: 1px;
+    cursor: pointer;
+    text-transform: uppercase;
+    transition: all 0.2s;
+    text-decoration: none;
+  }
+  .nav-cta:hover { background: var(--verde); color: var(--branco); transform: scale(1.05); }
+
+  /* ===== HERO ===== */
+  .hero {
+    background: linear-gradient(135deg, #000000 0%, #002776 40%, #009C3B 100%);
+    padding: 80px 40px 60px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle at 60% 40%, rgba(247,208,0,0.08) 0%, transparent 60%);
+    animation: rotate-bg 20s linear infinite;
+  }
+  @keyframes rotate-bg { to { transform: rotate(360deg); } }
+
+  .hero-badge {
+    display: inline-block;
+    background: var(--amarelo);
+    color: var(--cinza-escuro);
+    padding: 6px 20px;
+    font-size: 13px;
+    font-weight: 900;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+    clip-path: polygon(8px 0%, 100% 0%, calc(100% - 8px) 100%, 0% 100%);
+  }
+
+  .hero h1 {
+    font-family: 'Bebas Neue', cursive;
+    font-size: clamp(56px, 10vw, 120px);
+    line-height: 0.9;
+    letter-spacing: 4px;
+    color: var(--amarelo);
+    text-shadow: 0 0 60px rgba(247,208,0,0.3);
+    position: relative;
+    z-index: 1;
+  }
+  .hero h1 em {
+    display: block;
+    color: var(--branco);
+    font-style: normal;
+    font-size: 0.55em;
+    letter-spacing: 12px;
+  }
+
+  .hero-sub {
+    font-size: 18px;
+    color: rgba(255,255,255,0.8);
+    margin: 20px 0 40px;
+    font-weight: 400;
+    position: relative;
+    z-index: 1;
+  }
+
+  .hero-urgency {
+    background: rgba(0,0,0,0.5);
+    border: 1px solid rgba(247,208,0,0.3);
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 28px;
+    margin-bottom: 40px;
+    position: relative;
+    z-index: 1;
+  }
+  .dot-pulse {
+    width: 10px; height: 10px;
+    background: #ff3333;
+    border-radius: 50%;
+    animation: blink 1s infinite;
+    flex-shrink: 0;
+  }
+  @keyframes blink { 0%,100%{opacity:1} 50%{opacity:0.2} }
+
+  .urgency-text { font-size: 15px; font-weight: 700; }
+  .urgency-text span { color: var(--amarelo); font-size: 22px; }
+
+  /* CONTADOR */
+  .countdown-wrap {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    margin: 30px 0;
+    position: relative;
+    z-index: 1;
+  }
+  .count-box {
+    background: rgba(0,0,0,0.6);
+    border: 1px solid var(--amarelo);
+    padding: 12px 20px;
+    text-align: center;
+    min-width: 70px;
+  }
+  .count-num {
+    font-family: 'Bebas Neue';
+    font-size: 42px;
+    color: var(--amarelo);
+    line-height: 1;
+  }
+  .count-label { font-size: 11px; letter-spacing: 2px; color: rgba(255,255,255,0.6); text-transform: uppercase; }
+  .count-sep { font-family: 'Bebas Neue'; font-size: 42px; color: var(--amarelo); align-self: center; margin-top: -14px; }
+
+  /* ===== PRODUTOS ===== */
+  .section-produtos {
+    padding: 80px 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  .section-title {
+    text-align: center;
+    margin-bottom: 60px;
+  }
+  .section-title h2 {
+    font-family: 'Bebas Neue';
+    font-size: clamp(40px, 6vw, 72px);
+    letter-spacing: 4px;
+    color: var(--amarelo);
+  }
+  .section-title p {
+    color: rgba(255,255,255,0.6);
+    font-size: 16px;
+    margin-top: 8px;
+  }
+
+  .produtos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+    gap: 32px;
+  }
+
+  .produto-card {
+    background: #1a1a1a;
+    border: 1px solid rgba(247,208,0,0.15);
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.3s, border-color 0.3s;
+    cursor: pointer;
+  }
+  .produto-card:hover {
+    transform: translateY(-8px);
+    border-color: var(--amarelo);
+  }
+
+  .produto-badge {
+    position: absolute;
+    top: 16px;
+    left: 0;
+    background: var(--verde);
+    color: var(--branco);
+    padding: 6px 16px 6px 12px;
+    font-size: 12px;
+    font-weight: 900;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    clip-path: polygon(0 0, 100% 0, calc(100% - 8px) 100%, 0 100%);
+    z-index: 2;
+  }
+  .produto-badge.hot { background: #cc0000; }
+
+  .produto-img-wrap {
+    position: relative;
+    background: linear-gradient(180deg, #f5f0e0 0%, #e8e0c8 100%);
+    height: 380px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+  }
+  .produto-img-wrap img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top center;
+    transition: transform 0.5s;
+  }
+  .produto-card:hover .produto-img-wrap img { transform: scale(1.05); }
+
+  .produto-info {
+    padding: 24px;
+  }
+  .produto-tag {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    color: var(--verde);
+    text-transform: uppercase;
+    margin-bottom: 8px;
+  }
+  .produto-nome {
+    font-family: 'Barlow Condensed';
+    font-size: 28px;
+    font-weight: 900;
+    line-height: 1.1;
+    margin-bottom: 12px;
+    text-transform: uppercase;
+  }
+
+  .produto-features {
+    list-style: none;
+    margin-bottom: 20px;
+  }
+  .produto-features li {
+    font-size: 14px;
+    color: rgba(255,255,255,0.7);
+    padding: 4px 0;
+    padding-left: 20px;
+    position: relative;
+  }
+  .produto-features li::before {
+    content: '✓';
+    position: absolute;
+    left: 0;
+    color: var(--verde);
+    font-weight: 900;
+  }
+
+  .produto-preco-area {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+  }
+  .preco-de {
+    font-size: 16px;
+    color: rgba(255,255,255,0.4);
+    text-decoration: line-through;
+  }
+  .preco-por {
+    font-family: 'Bebas Neue';
+    font-size: 44px;
+    color: var(--amarelo);
+    line-height: 1;
+  }
+  .preco-parcel {
+    font-size: 13px;
+    color: rgba(255,255,255,0.5);
+    margin-top: -6px;
+  }
+
+  /* TAMANHOS */
+  .tamanhos-label {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: rgba(255,255,255,0.5);
+    text-transform: uppercase;
+    margin-bottom: 10px;
+  }
+  .tamanhos {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+  }
+  .tam-btn {
+    background: transparent;
+    border: 1px solid rgba(255,255,255,0.25);
+    color: rgba(255,255,255,0.7);
+    padding: 6px 14px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.2s;
+    font-family: 'Barlow';
+  }
+  .tam-btn:hover, .tam-btn.ativo {
+    background: var(--amarelo);
+    border-color: var(--amarelo);
+    color: var(--cinza-escuro);
+  }
+  .tam-btn.esgotado {
+    opacity: 0.3;
+    cursor: not-allowed;
+    text-decoration: line-through;
+  }
+
+  .btn-comprar {
+    width: 100%;
+    background: var(--amarelo);
+    color: var(--cinza-escuro);
+    border: none;
+    padding: 18px;
+    font-family: 'Barlow Condensed';
+    font-size: 20px;
+    font-weight: 900;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: all 0.2s;
+    position: relative;
+    overflow: hidden;
+  }
+  .btn-comprar::after {
+    content: '';
+    position: absolute;
+    top: 50%; left: 50%;
+    transform: translate(-50%,-50%) scale(0);
+    width: 100%; height: 100%;
+    background: rgba(0,0,0,0.1);
+    border-radius: 50%;
+    transition: transform 0.4s;
+  }
+  .btn-comprar:hover {
+    background: var(--verde);
+    color: var(--branco);
+    transform: scale(1.02);
+  }
+  .btn-comprar:active::after { transform: translate(-50%,-50%) scale(2); }
+
+  /* ===== SORTEIO ===== */
+  .section-sorteio {
+    background: linear-gradient(135deg, var(--verde-escuro), var(--azul));
+    padding: 80px 40px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+  .section-sorteio::before {
+    content: '★';
+    position: absolute;
+    font-size: 400px;
+    color: rgba(255,255,255,0.03);
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+  }
+  .sorteio-badge {
+    display: inline-block;
+    background: var(--amarelo);
+    color: var(--cinza-escuro);
+    padding: 8px 24px;
+    font-size: 13px;
+    font-weight: 900;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 24px;
+  }
+  .sorteio-title {
+    font-family: 'Bebas Neue';
+    font-size: clamp(42px, 7vw, 90px);
+    letter-spacing: 3px;
+    line-height: 1;
+    margin-bottom: 20px;
+    color: var(--amarelo);
+  }
+  .sorteio-title span { display: block; color: var(--branco); font-size: 0.55em; letter-spacing: 8px; }
+  .sorteio-desc {
+    font-size: 18px;
+    max-width: 600px;
+    margin: 0 auto 40px;
+    color: rgba(255,255,255,0.85);
+    line-height: 1.7;
+  }
+  .sorteio-steps {
+    display: flex;
+    justify-content: center;
+    gap: 0;
+    flex-wrap: wrap;
+    margin: 0 auto 40px;
+    max-width: 800px;
+  }
+  .step {
+    flex: 1;
+    min-width: 180px;
+    padding: 28px 20px;
+    text-align: center;
+    position: relative;
+    background: rgba(0,0,0,0.25);
+    border: 1px solid rgba(255,255,255,0.1);
+    margin: 4px;
+  }
+  .step-num {
+    font-family: 'Bebas Neue';
+    font-size: 52px;
+    color: var(--amarelo);
+    line-height: 1;
+    display: block;
+  }
+  .step-text {
+    font-size: 15px;
+    color: rgba(255,255,255,0.85);
+    margin-top: 8px;
+    font-weight: 600;
+  }
+
+  /* ===== GARANTIAS ===== */
+  .section-garantias {
+    padding: 60px 40px;
+    background: #111;
+  }
+  .garantias-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 24px;
+    max-width: 1000px;
+    margin: 0 auto;
+  }
+  .garantia-item {
+    text-align: center;
+    padding: 28px 16px;
+    border: 1px solid rgba(255,255,255,0.07);
+    background: rgba(255,255,255,0.02);
+    transition: border-color 0.3s;
+  }
+  .garantia-item:hover { border-color: var(--verde); }
+  .garantia-icon {
+    font-size: 36px;
+    display: block;
+    margin-bottom: 12px;
+  }
+  .garantia-titulo {
+    font-family: 'Barlow Condensed';
+    font-size: 18px;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--amarelo);
+    margin-bottom: 6px;
+  }
+  .garantia-desc { font-size: 14px; color: rgba(255,255,255,0.55); line-height: 1.5; }
+
+  /* ===== DEPOIMENTOS ===== */
+  .section-depo {
+    padding: 80px 40px;
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+  .depo-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    margin-top: 48px;
+  }
+  .depo-card {
+    background: #1a1a1a;
+    border-left: 3px solid var(--amarelo);
+    padding: 24px;
+  }
+  .depo-stars { color: var(--amarelo); font-size: 18px; margin-bottom: 12px; letter-spacing: 2px; }
+  .depo-text { font-size: 15px; color: rgba(255,255,255,0.8); line-height: 1.7; margin-bottom: 16px; font-style: italic; }
+  .depo-autor { font-size: 14px; font-weight: 700; color: var(--verde); }
+  .depo-cidade { font-size: 12px; color: rgba(255,255,255,0.4); }
+
+  /* ===== ESTOQUE ===== */
+  .estoque-bar-wrap {
+    background: rgba(255,255,255,0.08);
+    height: 8px;
+    border-radius: 4px;
+    overflow: hidden;
+    margin: 12px 0 6px;
+  }
+  .estoque-bar {
+    height: 100%;
+    background: linear-gradient(90deg, var(--verde), var(--amarelo));
+    border-radius: 4px;
+    animation: fill-bar 1.5s ease-out forwards;
+    width: 0%;
+  }
+  @keyframes fill-bar { to { width: var(--w); } }
+  .estoque-txt { font-size: 12px; color: rgba(255,255,255,0.5); }
+  .estoque-txt strong { color: #ff5555; }
+
+  /* ===== FOOTER ===== */
+  footer {
+    background: #000;
+    border-top: 1px solid rgba(247,208,0,0.2);
+    padding: 40px;
+    text-align: center;
+  }
+  .footer-logo {
+    font-family: 'Bebas Neue';
+    font-size: 32px;
+    color: var(--amarelo);
+    letter-spacing: 4px;
+    margin-bottom: 16px;
+  }
+  .footer-info { font-size: 13px; color: rgba(255,255,255,0.35); line-height: 1.8; }
+  .footer-flags {
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    margin: 24px 0;
+    flex-wrap: wrap;
+  }
+  .flag-item {
+    font-size: 13px;
+    color: rgba(255,255,255,0.5);
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .flag-item span { font-size: 18px; }
+
+  /* ===== STICKY CTA ===== */
+  .sticky-cta {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: var(--amarelo);
+    padding: 14px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    z-index: 999;
+    transform: translateY(100%);
+    transition: transform 0.4s;
+    box-shadow: 0 -4px 30px rgba(247,208,0,0.3);
+  }
+  .sticky-cta.visible { transform: translateY(0); }
+  .sticky-cta-text { font-family: 'Barlow Condensed'; font-size: 18px; font-weight: 900; color: var(--cinza-escuro); text-transform: uppercase; letter-spacing: 1px; }
+  .sticky-cta-btn {
+    background: var(--cinza-escuro);
+    color: var(--amarelo);
+    border: none;
+    padding: 12px 28px;
+    font-family: 'Barlow Condensed';
+    font-size: 16px;
+    font-weight: 900;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: all 0.2s;
+    white-space: nowrap;
+  }
+  .sticky-cta-btn:hover { background: var(--verde); color: var(--branco); }
+
+  /* ===== MODAL ===== */
+  .modal-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.85);
+    z-index: 9999;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+  }
+  .modal-overlay.open { display: flex; }
+  .modal-box {
+    background: #1a1a1a;
+    border: 1px solid var(--amarelo);
+    max-width: 480px;
+    width: 100%;
+    padding: 40px 32px;
+    position: relative;
+    animation: modal-in 0.3s ease;
+  }
+  @keyframes modal-in { from { transform: scale(0.9); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+  .modal-close {
+    position: absolute;
+    top: 16px; right: 16px;
+    background: none;
+    border: 1px solid rgba(255,255,255,0.2);
+    color: rgba(255,255,255,0.6);
+    width: 32px; height: 32px;
+    cursor: pointer;
+    font-size: 18px;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .modal-title {
+    font-family: 'Bebas Neue';
+    font-size: 36px;
+    color: var(--amarelo);
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+  }
+  .modal-sub { font-size: 14px; color: rgba(255,255,255,0.6); margin-bottom: 24px; }
+  .modal-form input, .modal-form select {
+    width: 100%;
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.15);
+    color: var(--branco);
+    padding: 14px 16px;
+    font-family: 'Barlow';
+    font-size: 15px;
+    margin-bottom: 12px;
+    outline: none;
+    transition: border-color 0.2s;
+  }
+  .modal-form input:focus, .modal-form select:focus { border-color: var(--amarelo); }
+  .modal-form select option { background: #1a1a1a; }
+  .modal-submit {
+    width: 100%;
+    background: var(--amarelo);
+    color: var(--cinza-escuro);
+    border: none;
+    padding: 18px;
+    font-family: 'Barlow Condensed';
+    font-size: 20px;
+    font-weight: 900;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: background 0.2s;
+    margin-top: 4px;
+  }
+  .modal-submit:hover { background: var(--verde); color: var(--branco); }
+  .modal-seguro {
+    text-align: center;
+    margin-top: 16px;
+    font-size: 13px;
+    color: rgba(255,255,255,0.4);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+  }
+
+  /* ANIMAÇÃO ENTRADA */
+  .fade-up {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.6s, transform 0.6s;
+  }
+  .fade-up.visible { opacity: 1; transform: translateY(0); }
+
+  @media (max-width: 600px) {
+    nav { padding: 14px 20px; }
+    .hero { padding: 60px 20px 40px; }
+    .section-produtos { padding: 60px 20px; }
+    .section-sorteio { padding: 60px 20px; }
+    .section-garantias { padding: 40px 20px; }
+    .section-depo { padding: 60px 20px; }
+    footer { padding: 32px 20px; }
+    .sticky-cta { flex-direction: column; gap: 8px; padding: 12px; }
+    .countdown-wrap { gap: 8px; }
+    .count-box { padding: 10px 12px; min-width: 56px; }
+    .count-num { font-size: 32px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- TOPBAR -->
+<div class="topbar">
+  🇧🇷 FRETE GRÁTIS PARA TODO O BRASIL &nbsp;|&nbsp; <span>100% ORIGINAL CBF × NIKE</span> &nbsp;|&nbsp; ENTREGA GARANTIDA
+</div>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo">BRASIL<span>FC</span></div>
+  <a href="#produtos" class="nav-cta">Comprar Agora</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-badge">⚽ Edição Especial 2024</div>
+  <h1>
+    <em>A Camisa da</em>
+    SELEÇÃO
+  </h1>
+  <p class="hero-sub">100% Original CBF × Nike · Entregamos para todo o Brasil · Nota fiscal inclusa</p>
+
+  <div class="hero-urgency">
+    <div class="dot-pulse"></div>
+    <div class="urgency-text">
+      Apenas <span id="estoque-hero">4.847</span> unidades disponíveis a R$150
+    </div>
+  </div>
+
+  <p style="font-size:14px;color:rgba(255,255,255,0.5);margin-bottom:12px;letter-spacing:2px;text-transform:uppercase;">Oferta especial encerra em</p>
+  <div class="countdown-wrap">
+    <div class="count-box"><div class="count-num" id="h">00</div><div class="count-label">horas</div></div>
+    <div class="count-sep">:</div>
+    <div class="count-box"><div class="count-num" id="m">00</div><div class="count-label">min</div></div>
+    <div class="count-sep">:</div>
+    <div class="count-box"><div class="count-num" id="s">00</div><div class="count-label">seg</div></div>
+  </div>
+</section>
+
+<!-- PRODUTOS -->
+<section class="section-produtos" id="produtos">
+  <div class="section-title fade-up">
+    <h2>Escolha seu Modelo</h2>
+    <p>Masculino ou feminino — mesmo DNA campeão do mundo</p>
+  </div>
+
+  <div class="produtos-grid">
+
+    <!-- MASCULINA -->
+    <div class="produto-card fade-up" onclick="abrirModal('Masculina')">
+      <div class="produto-badge hot">Mais Vendida</div>
+      <div class="produto-img-wrap">
+        <img src="b6002e9e-e247-46be-a023-665d9aaf964b.jpg" alt="Camiseta Brasil Masculina 2024" loading="lazy">
+      </div>
+      <div class="produto-info">
+        <div class="produto-tag">Camiseta Oficial</div>
+        <div class="produto-nome">Seleção Brasileira<br>Masculina 2024</div>
+        <ul class="produto-features">
+          <li>100% original CBF × Nike</li>
+          <li>Tecido Dri-FIT ADV</li>
+          <li>5 estrelas bordadas</li>
+          <li>Escudo CBF oficial</li>
+          <li>Nota fiscal inclusa</li>
+        </ul>
+
+        <div class="estoque-bar-wrap"><div class="estoque-bar" style="--w:38%"></div></div>
+        <div class="estoque-txt"><strong>⚠ Apenas 38% do estoque restante!</strong></div>
+
+        <div class="produto-preco-area" style="margin-top:16px">
+          <div>
+            <div class="preco-de">R$ 249,90</div>
+            <div class="preco-por">R$150</div>
+            <div class="preco-parcel">ou 5x de R$30 sem juros</div>
+          </div>
+        </div>
+
+        <div class="tamanhos-label">Selecione o tamanho</div>
+        <div class="tamanhos" onclick="event.stopPropagation()">
+          <button class="tam-btn" onclick="selecionarTam(this)">PP</button>
+          <button class="tam-btn" onclick="selecionarTam(this)">P</button>
+          <button class="tam-btn ativo" onclick="selecionarTam(this)">M</button>
+          <button class="tam-btn" onclick="selecionarTam(this)">G</button>
+          <button class="tam-btn" onclick="selecionarTam(this)">GG</button>
+          <button class="tam-btn esgotado" disabled>XGG</button>
+        </div>
+
+        <button class="btn-comprar">🛒 COMPRAR AGORA — R$150</button>
+      </div>
+    </div>
+
+    <!-- FEMININA -->
+    <div class="produto-card fade-up" onclick="abrirModal('Feminina')">
+      <div class="produto-badge">Lançamento</div>
+      <div class="produto-img-wrap">
+        <img src="d55678b3-5e70-450c-8f8c-0b04d7ad31ea.jpg" alt="Camiseta Brasil Feminina 2024" loading="lazy">
+      </div>
+      <div class="produto-info">
+        <div class="produto-tag">Camiseta Oficial</div>
+        <div class="produto-nome">Seleção Brasileira<br>Feminina 2024</div>
+        <ul class="produto-features">
+          <li>100% original CBF × Nike</li>
+          <li>Corte feminino exclusivo</li>
+          <li>5 estrelas bordadas</li>
+          <li>Escudo CBF oficial</li>
+          <li>Nota fiscal inclusa</li>
+        </ul>
+
+        <div class="estoque-bar-wrap"><div class="estoque-bar" style="--w:55%"></div></div>
+        <div class="estoque-txt"><strong>⚠ Mais da metade do estoque esgotado!</strong></div>
+
+        <div class="produto-preco-area" style="margin-top:16px">
+          <div>
+            <div class="preco-de">R$ 249,90</div>
+            <div class="preco-por">R$150</div>
+            <div class="preco-parcel">ou 5x de R$30 sem juros</div>
+          </div>
+        </div>
+
+        <div class="tamanhos-label">Selecione o tamanho</div>
+        <div class="tamanhos" onclick="event.stopPropagation()">
+          <button class="tam-btn" onclick="selecionarTam(this)">PP</button>
+          <button class="tam-btn ativo" onclick="selecionarTam(this)">P</button>
+          <button class="tam-btn" onclick="selecionarTam(this)">M</button>
+          <button class="tam-btn" onclick="selecionarTam(this)">G</button>
+          <button class="tam-btn" onclick="selecionarTam(this)">GG</button>
+          <button class="tam-btn" onclick="selecionarTam(this)">XGG</button>
+        </div>
+
+        <button class="btn-comprar">🛒 COMPRAR AGORA — R$150</button>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- SORTEIO -->
+<section class="section-sorteio">
+  <div class="sorteio-badge">🌟 Promoção Exclusiva</div>
+  <div class="sorteio-title">
+    <span>Compre 3 e Participe do</span>
+    SORTEIO
+  </div>
+  <p class="sorteio-desc">
+    Leve <strong>3 camisetas</strong> e você é automaticamente inscrito no sorteio de uma <strong>camiseta oficial autografada por um craque da Seleção</strong>. Sem cupom, sem formulário — automático!
+  </p>
+  <div class="sorteio-steps fade-up">
+    <div class="step">
+      <span class="step-num">01</span>
+      <div class="step-text">Escolha 3 camisetas</div>
+    </div>
+    <div class="step">
+      <span class="step-num">02</span>
+      <div class="step-text">Finalize sua compra</div>
+    </div>
+    <div class="step">
+      <span class="step-num">03</span>
+      <div class="step-text">Inscrito automaticamente</div>
+    </div>
+    <div class="step">
+      <span class="step-num">04</span>
+      <div class="step-text">Aguarda o sorteio!</div>
+    </div>
+  </div>
+  <a href="#produtos" class="nav-cta" style="font-size:18px;padding:16px 40px;">QUERO PARTICIPAR DO SORTEIO</a>
+</section>
+
+<!-- GARANTIAS -->
+<section class="section-garantias">
+  <div class="garantias-grid">
+    <div class="garantia-item fade-up">
+      <span class="garantia-icon">🏅</span>
+      <div class="garantia-titulo">100% Original</div>
+      <div class="garantia-desc">Produto oficial CBF e Nike com nota fiscal e certificado de autenticidade</div>
+    </div>
+    <div class="garantia-item fade-up">
+      <span class="garantia-icon">🚚</span>
+      <div class="garantia-titulo">Todo Brasil</div>
+      <div class="garantia-desc">Entregamos para qualquer cidade do Brasil. Frete grátis para pedidos acima de R$300</div>
+    </div>
+    <div class="garantia-item fade-up">
+      <span class="garantia-icon">🔒</span>
+      <div class="garantia-titulo">Pagamento Seguro</div>
+      <div class="garantia-desc">PIX, cartão de crédito em até 5x sem juros. Ambiente 100% criptografado</div>
+    </div>
+    <div class="garantia-item fade-up">
+      <span class="garantia-icon">↩️</span>
+      <div class="garantia-titulo">Troca Fácil</div>
+      <div class="garantia-desc">Não gostou do tamanho? Troca grátis em até 30 dias sem burocracia</div>
+    </div>
+    <div class="garantia-item fade-up">
+      <span class="garantia-icon">📦</span>
+      <div class="garantia-titulo">Entrega Rápida</div>
+      <div class="garantia-desc">Enviamos em até 24h após confirmação. Rastreamento em tempo real</div>
+    </div>
+  </div>
+</section>
+
+<!-- DEPOIMENTOS -->
+<section class="section-depo">
+  <div class="section-title fade-up">
+    <h2>O Que Dizem Nossos Clientes</h2>
+    <p>+3.200 camisetas entregues e aprovadas</p>
+  </div>
+  <div class="depo-grid">
+    <div class="depo-card fade-up">
+      <div class="depo-stars">★★★★★</div>
+      <div class="depo-text">"Comprei pra mim e pro meu filho. Chegou em 3 dias, embalagem perfeita e o tecido é incrível. Original de verdade!"</div>
+      <div class="depo-autor">Rodrigo M.</div>
+      <div class="depo-cidade">São Paulo, SP</div>
+    </div>
+    <div class="depo-card fade-up">
+      <div class="depo-stars">★★★★★</div>
+      <div class="depo-text">"Comprei 3 pra participar do sorteio rsrs mas a camiseta feminina ficou perfeita. Corte lindo, tecido leve. Amei!"</div>
+      <div class="depo-autor">Camila F.</div>
+      <div class="depo-cidade">Belo Horizonte, MG</div>
+    </div>
+    <div class="depo-card fade-up">
+      <div class="depo-stars">★★★★★</div>
+      <div class="depo-text">"Já comprei camisa de Brasil falsificada antes. Essa é ORIGINAL mesmo. Diferença absurda na qualidade. Valeu demais os R$150!"</div>
+      <div class="depo-autor">Thiago L.</div>
+      <div class="depo-cidade">Recife, PE</div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">BRASIL FC</div>
+  <div class="footer-flags">
+    <div class="flag-item"><span>🔒</span> Site Seguro</div>
+    <div class="flag-item"><span>📋</span> CNPJ: 00.000.000/0001-00</div>
+    <div class="flag-item"><span>🇧🇷</span> Produto 100% Nacional</div>
+    <div class="flag-item"><span>⭐</span> Procon Aprovado</div>
+  </div>
+  <div class="footer-info">
+    © 2024 Brasil FC Store — Todos os direitos reservados<br>
+    As 5.000 primeiras unidades saem por R$150. Após esse limite, o preço volta a R$249,90.<br>
+    Frete grátis válido para compras acima de R$300. Demais pedidos: frete calculado no checkout.
+  </div>
+</footer>
+
+<!-- STICKY CTA -->
+<div class="sticky-cta" id="stickyCta">
+  <div class="sticky-cta-text">🇧🇷 Camiseta Oficial por apenas <strong>R$150</strong></div>
+  <button class="sticky-cta-btn" onclick="document.getElementById('produtos').scrollIntoView({behavior:'smooth'})">COMPRAR AGORA ↓</button>
+</div>
+
+<!-- MODAL PEDIDO -->
+<div class="modal-overlay" id="modalOverlay">
+  <div class="modal-box">
+    <button class="modal-close" onclick="fecharModal()">✕</button>
+    <div class="modal-title">FINALIZAR PEDIDO</div>
+    <div class="modal-sub">Camiseta Brasil <span id="modal-tipo">Masculina</span> — R$150,00</div>
+    <div class="modal-form">
+      <input type="text" placeholder="Seu nome completo" id="inp-nome">
+      <input type="tel" placeholder="WhatsApp (com DDD)" id="inp-tel">
+      <input type="email" placeholder="E-mail para rastreamento" id="inp-email">
+      <select id="inp-tam">
+        <option value="">Selecione o tamanho</option>
+        <option>PP</option><option>P</option><option selected>M</option><option>G</option><option>GG</option><option>XGG</option>
+      </select>
+      <select id="inp-qtd" onchange="atualizarTotal()">
+        <option value="1">1 camiseta — R$150</option>
+        <option value="2">2 camisetas — R$300</option>
+        <option value="3">3 camisetas — R$450 🌟 PARTICIPA DO SORTEIO!</option>
+        <option value="4">4 camisetas — R$600</option>
+        <option value="5">5 camisetas — R$750</option>
+      </select>
+      <div id="sorteio-aviso" style="display:none;background:rgba(0,155,59,0.15);border:1px solid var(--verde);padding:12px 16px;margin-bottom:12px;font-size:14px;color:#7fff9f;">
+        🌟 Você vai participar do sorteio da camiseta autografada!
+      </div>
+      <button class="modal-submit" id="btn-submit" onclick="finalizarPedido()">CONFIRMAR PEDIDO — R$<span id="total-val">150</span></button>
+    </div>
+    <div class="modal-seguro">🔒 Pagamento 100% seguro · Dados criptografados</div>
+  </div>
+</div>
+
+<script>
+// COUNTDOWN
+function countdown() {
+  const end = new Date();
+  end.setHours(end.getHours() + 3, end.getMinutes() + 47, end.getSeconds() + 22);
+  const stored = localStorage.getItem('cdEnd');
+  const target = stored ? new Date(parseInt(stored)) : end;
+  if (!stored) localStorage.setItem('cdEnd', target.getTime());
+
+  function tick() {
+    const diff = target - new Date();
+    if (diff <= 0) { document.getElementById('h').textContent = '00'; document.getElementById('m').textContent = '00'; document.getElementById('s').textContent = '00'; return; }
+    const h = Math.floor(diff/3600000);
+    const m = Math.floor((diff%3600000)/60000);
+    const s = Math.floor((diff%60000)/1000);
+    document.getElementById('h').textContent = String(h).padStart(2,'0');
+    document.getElementById('m').textContent = String(m).padStart(2,'0');
+    document.getElementById('s').textContent = String(s).padStart(2,'0');
+  }
+  tick();
+  setInterval(tick, 1000);
+}
+countdown();
+
+// ESTOQUE DECRESCENTE
+let estoqueAtual = 4847;
+setInterval(() => {
+  if (estoqueAtual > 4200) {
+    estoqueAtual -= Math.floor(Math.random() * 3);
+    const el = document.getElementById('estoque-hero');
+    if (el) el.textContent = estoqueAtual.toLocaleString('pt-BR');
+  }
+}, 8000);
+
+// STICKY CTA
+window.addEventListener('scroll', () => {
+  const cta = document.getElementById('stickyCta');
+  if (window.scrollY > 400) cta.classList.add('visible');
+  else cta.classList.remove('visible');
+});
+
+// FADE UP
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+}, { threshold: 0.15 });
+document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+
+// TAMANHOS
+function selecionarTam(btn) {
+  const parent = btn.closest('.tamanhos');
+  parent.querySelectorAll('.tam-btn').forEach(b => b.classList.remove('ativo'));
+  btn.classList.add('ativo');
+}
+
+// MODAL
+let tipoAtual = 'Masculina';
+function abrirModal(tipo) {
+  tipoAtual = tipo;
+  document.getElementById('modal-tipo').textContent = tipo;
+  document.getElementById('modalOverlay').classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+function fecharModal() {
+  document.getElementById('modalOverlay').classList.remove('open');
+  document.body.style.overflow = '';
+}
+document.getElementById('modalOverlay').addEventListener('click', e => {
+  if (e.target === document.getElementById('modalOverlay')) fecharModal();
+});
+
+function atualizarTotal() {
+  const qtd = parseInt(document.getElementById('inp-qtd').value);
+  document.getElementById('total-val').textContent = (qtd * 150).toLocaleString('pt-BR');
+  document.getElementById('sorteio-aviso').style.display = qtd >= 3 ? 'block' : 'none';
+}
+
+// ========================================================
+// COLE SEU LINK DE PAGAMENTO ABAIXO (substitua o texto
+// entre as aspas pelo seu link real da gateway):
+// ========================================================
+const LINK_PAGAMENTO = "https://SEU_LINK_DE_PAGAMENTO_AQUI";
+// ========================================================
+
+function finalizarPedido() {
+  const nome = document.getElementById('inp-nome').value.trim();
+  const tel = document.getElementById('inp-tel').value.trim();
+  const tam = document.getElementById('inp-tam').value;
+  if (!nome || !tel || !tam) { alert('Por favor, preencha nome, WhatsApp e tamanho!'); return; }
+  window.open(LINK_PAGAMENTO, '_blank');
+  fecharModal();
+}
+
+// Botões fora do card também abrem modal
+document.querySelectorAll('.btn-comprar').forEach((btn, i) => {
+  btn.addEventListener('click', e => {
+    e.stopPropagation();
+    abrirModal(i === 0 ? 'Masculina' : 'Feminina');
+  });
+});
+</script>
+</body>
+</html>
